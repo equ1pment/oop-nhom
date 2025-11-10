@@ -5,7 +5,7 @@ public class Kho extends KhoBase {
 
     @Override
     public void hienThiThongTinKho () {
-        System.out.println("--- KHO NGUOI MUA ---");
+        System.out.println("--- KHO CUA NONG TRAI ---");
 
         System.out.println("--- Danh sach sinh vat ---");
         if (danhSachSinhVatNongTrai.isEmpty()) {

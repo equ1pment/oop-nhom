@@ -55,7 +55,7 @@ public  abstract class KhoBase {
         }
 
         for (NguyenLieuThuHoach nguyenLieu : danhSachNguyenLieuThuHoach) {
-            tongTien = tongTien + (nguyenLieu.getSoLuong() * nguyenLieu.getSoLuong());
+            tongTien = tongTien + (nguyenLieu.getGiaban() * nguyenLieu.getSoLuong());
         }
 
         return tongTien;
